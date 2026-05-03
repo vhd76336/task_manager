@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tasks - TaskPro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">TaskPro</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/tasks">Tasks</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+
+<!-- TITLE -->
+<section class="page-title">
+  <h1>Task Manager Dashboard</h1>
+  <p>Manage your tasks with full control</p>
+</section>
+
+<!-- INPUT -->
+<section class="task-section">
+
+  <div class="task-form">
+    <input type="text" id="taskInput" placeholder="Enter a new task..." />
+  </div>
+
+  <!-- BUTTONS -->
+  <div class="action-buttons">
+
+    <button class="btn-action add-btn" onclick="addTask()">
+      Add Task
+    </button>
+
+    <button class="btn-action view-btn" onclick="viewTasks()">
+      View Tasks
+    </button>
+
+    <button class="btn-action update-btn" onclick="updateSelectedTask()">
+      Update Task
+    </button>
+
+    <button class="btn-action delete-btn" onclick="deleteSelectedTask()">
+      Delete Task
+    </button>
+
+  </div>
+
+  <p style="text-align:center; margin-top:15px; color:gray;">
+    Click a task to select it for update or delete
+  </p>
+
+  <!-- TASK LIST -->
+  <div id="taskList" class="task-list"></div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 TaskPro | Full Stack Project</p>
+</footer>
+
+<!-- SCRIPT -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
